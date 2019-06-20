@@ -1,7 +1,7 @@
 # nginx详解之语法规则
-`asd`
-## 1、location [=|~|~*|^~] /uri/ { … }
-`
+
+## 1、`location` [=|~|~*|^~] /uri/ { … }
+```
 location  = / {
   # 精确匹配 / ，主机名后面不能带任何字符串
   [ configuration A ] 
@@ -44,7 +44,7 @@ location ~ /images/abc/ {
     [ configuration H ] 
 }
 location ~* /js/.*/\.js
-`
+```
 
 ## 2、符号解释
 **=**开头表示精确匹配
@@ -60,7 +60,7 @@ location ~* /js/.*/\.js
 **/**通用匹配，任何请求都会匹配到
 
 > location = / {多个location配置的情况下匹配顺序为首先匹配 = 其次匹配 ^~ 其次是按文件中的顺序的正则匹配，最后是交给 / 通用匹配。 当匹配成功的时候，停止匹配，按当前匹配规则处理请求。
-`
+```
 location ~ /login {
    #规则A
 }
@@ -85,4 +85,4 @@ location !~* \.xhtml$ {
 location / {
    #规则H
 }
-`
+```
