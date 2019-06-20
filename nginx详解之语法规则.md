@@ -1,5 +1,5 @@
 # nginx详解之语法规则
-
+`asd`
 ## 1、location [=|~|~*|^~] /uri/ { … }
 `
 location  = / {
