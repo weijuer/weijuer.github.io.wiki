@@ -2,11 +2,11 @@ windows 设置临时变量
 
 1.查看某个环境变量，xxx为变量名
 
-1.1 直接set命令开干
+1.1 set命令
 ```bash
 set xxx
 ```
-1.2
+1.2 echo命令
 ```bash
 echo %xxx%
 ```
